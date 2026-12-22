@@ -1,3 +1,5 @@
+[2026 年课程打印资料 · 四门课导航](https://github.com/Huoyuuu/2026-llm-exam-solutions/blob/main/COURSES.md)
+
 # 大模型技术深度解析 · 开卷参考讲义
 
 [下载完整讲义（35 页）](大模型技术深度解析-开卷参考讲义.pdf?raw=true) · [单独下载速查表（2 页）](大模型技术深度解析-全册速查表.pdf?raw=true)
@@ -20,15 +22,6 @@ A4 黑白单面版。前两页按关键词、课堂作业和相近问题查找�
 | 关键词索引 | 奖学金初筛与群体公平 |
 | --- | --- |
 | ![关键词与题目索引](assets/preview.png) | ![混淆矩阵、指标计算与参考答案](assets/example.png) |
-
-## 2026 年其他课程打印资料
-
-| 课程仓库 | 内容 | PDF 下载 |
-| --- | --- | --- |
-| [高性能计算机体系结构](https://github.com/Huoyuuu/2026-computer-architecture-exam-solutions) | 14 套试卷，含流水线、分支预测与 Cache 一致性 | [开卷黑白版 · 77 页](https://github.com/Huoyuuu/2026-computer-architecture-exam-solutions/blob/main/解析版/高性能计算机体系结构_历年真题详解_开卷黑白版.pdf?raw=true) |
-| [分布式数据库系统](https://github.com/Huoyuuu/2026-distributed-database-exam-solutions) | 分片、查询优化、事务与恢复 | [参考解析 · 29 页](https://github.com/Huoyuuu/2026-distributed-database-exam-solutions/blob/master/分布式数据库_往年试题参考解析.pdf?raw=true) |
-| [最优化方法 · 期末试题](https://github.com/Huoyuuu/2026-optimization-exam-solutions) | 2009–2025 年期末题与预测题 | [分专题 · 51 页](https://github.com/Huoyuuu/2026-optimization-exam-solutions/blob/main/打印版/最优化方法_往年试题_参考解析_打印版.pdf?raw=true) · [按年份 · 39 页](https://github.com/Huoyuuu/2026-optimization-exam-solutions/blob/main/打印版/最优化方法_往年试题_按年解答_打印版.pdf?raw=true) |
-| [最优化方法 · 教材习题](https://github.com/Huoyuuu/2026-optimization-exercise-solutions) | 第一章习题 1.1–1.27；第二章为交互网页 | [第一章 · 29 页](https://github.com/Huoyuuu/2026-optimization-exercise-solutions/blob/main/第一章-预备知识/最优化习题解析第一章.pdf?raw=true) |
 
 ## 编译
 
