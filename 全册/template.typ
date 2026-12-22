@@ -91,12 +91,16 @@
     })
   }
   show heading.where(level: 2): it => block(above: pc(1.3em, 2.4em), below: pc(0.6em, 1em), sticky: true, {
-    set text(font: sans, size: pc(10.5pt, 12.5pt), weight: "bold")
+    set text(font: sans, size: pc(11.5pt, 12.5pt), weight: "bold")
     if it.numbering != none { counter(heading).display("1.1"); h(0.6em) }
     it.body
   })
-  show heading.where(level: 3): it => block(above: pc(1em, 1.8em), below: pc(0.5em, 0.9em), sticky: true,
-    text(font: sans, size: pc(9.5pt, 11pt), weight: "bold", it.body))
+  show heading.where(level: 3): it => block(above: 8pt, below: 5pt, sticky: true, {
+    set text(font: sans, size: pc(10.3pt, 11pt), weight: "bold")
+    counter(heading).display("1.1.1")
+    h(0.6em)
+    it.body
+  })
   body
 }
 
@@ -157,7 +161,7 @@
 }
 
 // 答案里的步骤标题：单独一行，加粗，和下面的算式不分页
-#let step(body) = block(above: pc(0.8em, 1.15em), below: pc(0.4em, 0.6em), sticky: true, text(font: sans, weight: "bold", body))
+#let step(body) = block(above: 7pt, below: 5pt, sticky: true, stroke: (left: 1.6pt), inset: (left: 5pt), text(font: sans, size: 10pt, weight: "bold", body))
 // 答案里的结论：灰底框，突出最后的答案
 #let concl(body) = block(width: 100%, above: pc(0.6em, 1em), below: 0.4em, fill: luma(232), inset: pc((x: 5pt, y: 4pt), (x: 8pt, y: 6pt)),
   [#text(font: sans, weight: "bold")[结论] #h(0.5em) #body])
@@ -264,3 +268,9 @@
 // 公式速查用的一行：左名右式
 #let fml(name, body) = grid(columns: (7.5em, 1fr), column-gutter: 0.6em,
   text(weight: "bold", name), body)
+
+// 连续讲解共用双线框。三级标题随小节编号，和段内强调分开。
+#let explain(body) = block(width: 100%, breakable: true, above: 8pt, below: 8pt,
+  stroke: 0.5pt, inset: 1.6pt,
+  block(width: 100%, breakable: true, stroke: 0.5pt, inset: (x: 6pt, y: 5pt), body))
+#let subtopic(body) = heading(level: 3, numbering: "1.1.1", body)
